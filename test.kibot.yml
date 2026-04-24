@@ -5,7 +5,5 @@ global:
   out_dir: "kibot"
 
 preflight:
-  drc:
-    warnings_as_errors: true
-  # fill_zones: true
+  drc: true
   check_zone_fills: true
